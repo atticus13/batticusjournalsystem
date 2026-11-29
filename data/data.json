@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:22:57+00:00",
+  "generated_at": "2026-11-29T23:11:30+00:00",
   "sources": {
     "letterboxd": "ok",
     "hardcover": "ok",
@@ -723,6 +723,20 @@
     }
   ],
   "books": [
+    {
+      "id": "20631244",
+      "title": "The Value of Everything: Making and Taking in the Global Economy",
+      "authors": [
+        "Mariana Mazzucato"
+      ],
+      "status_id": 1,
+      "rating": null,
+      "review": "",
+      "reviewed_at": null,
+      "date_added": "2021-02-13",
+      "updated_at": "2026-11-29T16:15:48.852981+00:00",
+      "reads": []
+    },
     {
       "id": "20631069",
       "title": "1984",
@@ -2797,20 +2811,6 @@
       "reviewed_at": null,
       "date_added": "2022-05-22",
       "updated_at": "2026-11-11T13:53:12.287061+00:00",
-      "reads": []
-    },
-    {
-      "id": "20631244",
-      "title": "The Value of Everything: Making and Taking in the Global Economy",
-      "authors": [
-        "Mariana Mazzucato"
-      ],
-      "status_id": 1,
-      "rating": null,
-      "review": "",
-      "reviewed_at": null,
-      "date_added": "2021-02-13",
-      "updated_at": "2026-11-11T13:53:12.195884+00:00",
       "reads": []
     },
     {
