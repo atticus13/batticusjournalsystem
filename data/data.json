@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:11:30+00:00",
+  "generated_at": "2026-11-30T17:05:57+00:00",
   "sources": {
     "letterboxd": "ok",
     "hardcover": "ok",
@@ -7,6 +7,17 @@
     "letterboxd_tags": "error: HTTP 403 from letterboxd.com/atlas_atticus/tags/diary/: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
   },
   "movies": [
+    {
+      "id": "letterboxd-watch-1609992883",
+      "title": "Top Gear: The Great African Adventure",
+      "year": 2013,
+      "watched_date": "2026-11-28",
+      "rating": null,
+      "rewatch": false,
+      "review": "",
+      "url": "https://letterboxd.com/atlas_atticus/film/top-gear-the-great-african-adventure/",
+      "tags": []
+    },
     {
       "id": "letterboxd-watch-1604327515",
       "title": "Harold and Maude",
@@ -16,6 +27,17 @@
       "rewatch": true,
       "review": "",
       "url": "https://letterboxd.com/atlas_atticus/film/harold-and-maude/1/",
+      "tags": []
+    },
+    {
+      "id": "letterboxd-watch-1609993287",
+      "title": "Top Gear: The Great Adventures 4",
+      "year": 2011,
+      "watched_date": "2026-11-26",
+      "rating": null,
+      "rewatch": false,
+      "review": "",
+      "url": "https://letterboxd.com/atlas_atticus/film/top-gear-the-great-adventures-4/",
       "tags": []
     },
     {
@@ -5259,8 +5281,7 @@
       "id": "20631056",
       "title": "Lolita",
       "authors": [
-        "Vladimir Nabokov",
-        "Martin Amis"
+        "Vladimir Nabokov"
       ],
       "status_id": 3,
       "rating": null,
