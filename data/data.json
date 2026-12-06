@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:17:37+00:00",
+  "generated_at": "2026-12-06T14:30:50+00:00",
   "sources": {
     "letterboxd": "ok",
     "hardcover": "ok",
@@ -756,6 +756,47 @@
     }
   ],
   "books": [
+    {
+      "id": "20631063",
+      "title": "Harry Potter and the Chamber of Secrets",
+      "authors": [
+        "J.K. Rowling",
+        "Mary GrandPré"
+      ],
+      "status_id": 2,
+      "rating": null,
+      "review": "",
+      "reviewed_at": null,
+      "date_added": "2021-07-16",
+      "updated_at": "2026-12-06T02:03:56.526072+00:00",
+      "reads": [
+        {
+          "started_at": "2026-12-05",
+          "finished_at": null,
+          "progress_pages": null
+        }
+      ]
+    },
+    {
+      "id": "21707620",
+      "title": "Harry Potter and the Sorcerer's Stone (Full Cast Edition) Audio Book",
+      "authors": [
+        "J.K. Rowling"
+      ],
+      "status_id": 3,
+      "rating": null,
+      "review": "",
+      "reviewed_at": null,
+      "date_added": "2026-12-06",
+      "updated_at": "2026-12-06T01:56:20.662848+00:00",
+      "reads": [
+        {
+          "started_at": "2026-11-25",
+          "finished_at": "2026-12-05",
+          "progress_pages": null
+        }
+      ]
+    },
     {
       "id": "20631244",
       "title": "The Value of Everything: Making and Taking in the Global Economy",
@@ -5207,21 +5248,6 @@
       "reviewed_at": null,
       "date_added": "2023-02-03",
       "updated_at": "2026-11-11T13:52:16.990543+00:00",
-      "reads": []
-    },
-    {
-      "id": "20631063",
-      "title": "Harry Potter and the Chamber of Secrets",
-      "authors": [
-        "J.K. Rowling",
-        "Mary GrandPré"
-      ],
-      "status_id": 3,
-      "rating": null,
-      "review": "",
-      "reviewed_at": null,
-      "date_added": "2021-07-16",
-      "updated_at": "2026-11-11T13:52:16.860133+00:00",
       "reads": []
     },
     {
