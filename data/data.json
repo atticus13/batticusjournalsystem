@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:59:21+00:00",
+  "generated_at": "2026-12-11T08:33:56+00:00",
   "sources": {
     "letterboxd": "ok",
     "hardcover": "ok",
@@ -6815,6 +6815,17 @@
     }
   ],
   "workouts": [
+    {
+      "id": "21302406323",
+      "type": "WeightTraining",
+      "start_local": "2026-12-10T16:45:20Z",
+      "distance_m": 0.0,
+      "moving_time_s": 2995,
+      "elapsed_time_s": 2995,
+      "elevation_gain_m": 0,
+      "avg_hr": null,
+      "max_hr": null
+    },
     {
       "id": "21279221195",
       "type": "Run",
