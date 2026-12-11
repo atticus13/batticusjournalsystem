@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:33:56+00:00",
+  "generated_at": "2026-12-11T22:06:21+00:00",
   "sources": {
     "letterboxd": "ok",
     "hardcover": "ok",
@@ -756,6 +756,27 @@
     }
   ],
   "books": [
+    {
+      "id": "20631246",
+      "title": "Harry Potter and the Philosopher's Stone",
+      "authors": [
+        "J.K. Rowling",
+        "Mary GrandPré"
+      ],
+      "status_id": 3,
+      "rating": null,
+      "review": "",
+      "reviewed_at": null,
+      "date_added": "2021-07-16",
+      "updated_at": "2026-12-11T15:14:43.626513+00:00",
+      "reads": [
+        {
+          "started_at": "2026-11-25",
+          "finished_at": "2026-12-05",
+          "progress_pages": null
+        }
+      ]
+    },
     {
       "id": "20631063",
       "title": "Harry Potter and the Chamber of Secrets",
@@ -2854,21 +2875,6 @@
           "progress_pages": null
         }
       ]
-    },
-    {
-      "id": "20631246",
-      "title": "Harry Potter and the Philosopher's Stone",
-      "authors": [
-        "J.K. Rowling",
-        "Mary GrandPré"
-      ],
-      "status_id": 3,
-      "rating": null,
-      "review": "",
-      "reviewed_at": null,
-      "date_added": "2021-07-16",
-      "updated_at": "2026-11-11T13:53:12.304199+00:00",
-      "reads": []
     },
     {
       "id": "20631245",
@@ -6815,6 +6821,17 @@
     }
   ],
   "workouts": [
+    {
+      "id": "21309176303",
+      "type": "Run",
+      "start_local": "2026-12-11T09:20:15Z",
+      "distance_m": 3022.9,
+      "moving_time_s": 1128,
+      "elapsed_time_s": 1497,
+      "elevation_gain_m": 17.0,
+      "avg_hr": 163.0,
+      "max_hr": 177.0
+    },
     {
       "id": "21302406323",
       "type": "WeightTraining",
