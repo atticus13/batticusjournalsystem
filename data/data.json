@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T13:20:39+00:00",
+  "generated_at": "2026-12-16T01:21:05+00:00",
   "sources": {
     "letterboxd": "ok",
     "hardcover": "ok",
-    "strava": "error: HTTP 403 from www.strava.com/oauth/token: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\">\n<TITLE>ERROR: The request could not be satisfied</TITLE>\n</HEAD><BODY>\n<H1>403 ERROR</H1>\n<H2>The request could ",
+    "strava": "ok",
     "letterboxd_tags": "error: HTTP 403 from letterboxd.com/atlas_atticus/tags/diary/: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
   },
   "movies": [
@@ -3583,10 +3583,7 @@
       "id": "20631191",
       "title": "A Christmas Carol",
       "authors": [
-        "Charles Dickens",
-        "Joe L. Wheeler",
-        "Joe L. Wheeler",
-        "John Leech"
+        "Charles Dickens"
       ],
       "status_id": 3,
       "rating": 4.0,
@@ -6821,6 +6818,17 @@
     }
   ],
   "workouts": [
+    {
+      "id": "21359207844",
+      "type": "Run",
+      "start_local": "2026-12-15T15:58:52Z",
+      "distance_m": 4030.2,
+      "moving_time_s": 1531,
+      "elapsed_time_s": 1542,
+      "elevation_gain_m": 22.0,
+      "avg_hr": 153.1,
+      "max_hr": 173.0
+    },
     {
       "id": "21345299469",
       "type": "RockClimbing",
