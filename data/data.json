@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:17:39+00:00",
+  "generated_at": "2026-12-18T11:27:07+00:00",
   "sources": {
     "letterboxd": "ok",
     "hardcover": "ok",
@@ -4231,7 +4231,9 @@
       "id": "20631138",
       "title": "Memoirs of a Revolutionary",
       "authors": [
-        "Serge, Victor"
+        "Victor Serge",
+        "Charles Lamb",
+        "Peter Sedgwick"
       ],
       "status_id": 1,
       "rating": null,
@@ -6818,6 +6820,17 @@
     }
   ],
   "workouts": [
+    {
+      "id": "21382911412",
+      "type": "RockClimbing",
+      "start_local": "2026-12-17T16:25:16Z",
+      "distance_m": 0.0,
+      "moving_time_s": 5110,
+      "elapsed_time_s": 5110,
+      "elevation_gain_m": 0,
+      "avg_hr": 114.6,
+      "max_hr": 166.0
+    },
     {
       "id": "21381628521",
       "type": "Run",
