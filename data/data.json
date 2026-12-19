@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:51:48+00:00",
+  "generated_at": "2026-12-19T20:19:41+00:00",
   "sources": {
     "letterboxd": "ok",
     "hardcover": "ok",
@@ -6820,6 +6820,17 @@
     }
   ],
   "workouts": [
+    {
+      "id": "21401551176",
+      "type": "WeightTraining",
+      "start_local": "2026-12-19T12:17:15Z",
+      "distance_m": 0.0,
+      "moving_time_s": 2211,
+      "elapsed_time_s": 2220,
+      "elevation_gain_m": 0,
+      "avg_hr": 110.6,
+      "max_hr": 143.0
+    },
     {
       "id": "21382911412",
       "type": "RockClimbing",
