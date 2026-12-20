@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:19:41+00:00",
+  "generated_at": "2026-12-20T10:55:08+00:00",
   "sources": {
     "letterboxd": "ok",
     "hardcover": "ok",
@@ -1318,8 +1318,9 @@
     },
     {
       "id": "20631154",
-      "title": "Howl’s Moving Castle",
+      "title": "Howl's Moving Castle",
       "authors": [
+        "Tim Stevens",
         "Diana Wynne Jones"
       ],
       "status_id": 3,
@@ -6820,6 +6821,17 @@
     }
   ],
   "workouts": [
+    {
+      "id": "21402680910",
+      "type": "Run",
+      "start_local": "2026-12-19T14:45:27Z",
+      "distance_m": 6028.3,
+      "moving_time_s": 2287,
+      "elapsed_time_s": 2332,
+      "elevation_gain_m": 19.0,
+      "avg_hr": 158.2,
+      "max_hr": 175.0
+    },
     {
       "id": "21401551176",
       "type": "WeightTraining",
