@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:35:58+00:00",
+  "generated_at": "2026-12-21T13:12:07+00:00",
   "sources": {
     "letterboxd": "ok",
     "hardcover": "ok",
@@ -7,6 +7,17 @@
     "letterboxd_tags": "error: HTTP 403 from letterboxd.com/atlas_atticus/tags/diary/: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
   },
   "movies": [
+    {
+      "id": "letterboxd-review-1642898059",
+      "title": "The Bishop's Wife",
+      "year": 1947,
+      "watched_date": "2026-12-20",
+      "rating": 3.0,
+      "rewatch": false,
+      "review": "Not a good enough Christmas movie to make it into the yearly rotation, and I don't even think it's an especially memorable Carey Grant movie. However, I'm really glad I watched it. In the morning, I cooked brunch for friends, then my girlfriend took a nap on the couch, with her dog perched on top of the couch. After she woke up, we lazily started The Bishop's Wife. It's the perfect movie for a slow Christmas afternoon.\n\nCarey Grant as a suave, flirtatious angel is a bold premise for a Christmas movie, and I'd say it even edges on scandalous enough to not work. There is sexual energy between Grant and Loretta Young. The way they press their cheeks together as they ice skate around the park, or when she pulls back from him as he confesses his feelings, it's intimate and warm in a Christmas-y way. And still, it works. It works because the heavenly mission Grant is on is genuine, and it is earnest. The Bishop must learn that he is getting in his own way, and that the only thing standing between him and his principles is his weak spine. But there is hope for him to rise up as a leader, with the help of the Angel. There's a real love for humanity here. Morals aren't cast aside for love; scandal and philanthropy nestle side-by-side in this story.\n\nI also really love how in this story, the Bishop goes to the atheist for advice. It's a common movie scene where the protagonist goes to the local priest for guidance, and it's often a comforting and familial moment, as they sit in a cozy room and the priest gives folksy, timeless advice for how to live life properly (Going My Way, On the Waterfront, The Quiet Man, Moonstruck, etc.). The Bishop's Wife keeps all the comfort and warmth in this interaction, but flips the dynamic as the radical, quirky professor is the one to give caring advice to the bishop. It's a great twist.",
+      "url": "https://letterboxd.com/atlas_atticus/film/the-bishops-wife/",
+      "tags": []
+    },
     {
       "id": "letterboxd-watch-1642278779",
       "title": "Merry Christmas, Mr. Bean",
@@ -34,7 +45,7 @@
       "title": "The Muppet Christmas Carol",
       "year": 1992,
       "watched_date": "2026-12-01",
-      "rating": 3.0,
+      "rating": 5.0,
       "rewatch": true,
       "review": "",
       "url": "https://letterboxd.com/atlas_atticus/film/the-muppet-christmas-carol/1/",
