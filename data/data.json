@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:12:07+00:00",
+  "generated_at": "2026-12-21T23:38:09+00:00",
   "sources": {
     "letterboxd": "ok",
     "hardcover": "ok",
@@ -7,6 +7,17 @@
     "letterboxd_tags": "error: HTTP 403 from letterboxd.com/atlas_atticus/tags/diary/: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
   },
   "movies": [
+    {
+      "id": "letterboxd-review-1644049663",
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "watched_date": "2026-12-21",
+      "rating": 3.0,
+      "rewatch": false,
+      "review": "For much of this movie, I had no idea what was going on. Though, seeing it in RPX redeemed those confused moments for me, because I do like being visually and auditorily overwhelmed by the sound of big space guns loudly shooting at sandworms. In short, I had a really good time. It's a pretty movie, and the soundtrack blowing over us was a really great experience.\n\n----\n\nDune parts 1 and 2 spent so much time convincing me that the humans at the center of the story don't matter. They're all pawns in a big, operatic chess match. Paul seems to liquidate his personality in the service of his prophetic visions, becoming only a vessel for the passage of time through this 3D chess match. He, like most of the characters, don't feel human to me. It doesn't help that Villeneuve loves to present this multicultural lore as just brutalist, colorless architecture and design, further flattening the humanity. It's all calculated. Plans within plans within plans, laid out by lifeless characters in a colorless world. For the Bene Gesserit, even art and culture are nothing more than fertile soil for the grand scheme of intergalactic politics.\n\nAnd then, in Dune Part 3, I'm suddenly supposed to be moved by the love and romance and heartache of these characters? What?? You so effectively stripped their humanity, then expect me to see it? I'm sorry but I just don't feel Paul's love, or Alia's fear.\n\nThe most human character in this movie is Princess Irulan, who's pain and fear feel real and familiar. When Paul oppresses her onto the ground with his shout, her tears and stutters of fear were so arresting. A real human, feeling real terror. And yet, the movie does so little with her.\n\nDespite all this criticism I'm expressing, I still know I am missing something with Dune. I've been rummaging around for it over the years by reading the book, and arguing with friends, and watching the movies. I don't know how to love art that feels indifferent to the inner world of humanity (looking at you, Lanthimos). But I also know this come from a place of inflexible principles, and i should be more open minded to the unique and worthwhile expression in Herbert's Dune. I wish Villeneuve could have helped me understand, but I don't think he did.\n\nI do plan to rewatch these someday. I think it would be really enlightening for me to watch with a group of talkative friends, and an argument over drinks might bring me across the last mile.",
+      "url": "https://letterboxd.com/atlas_atticus/film/dune-part-three/",
+      "tags": []
+    },
     {
       "id": "letterboxd-review-1642898059",
       "title": "The Bishop's Wife",
