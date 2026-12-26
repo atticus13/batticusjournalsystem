@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:46:34+00:00",
+  "generated_at": "2026-12-26T20:56:52+00:00",
   "sources": {
     "letterboxd": "ok",
     "hardcover": "ok",
@@ -800,6 +800,21 @@
     }
   ],
   "books": [
+    {
+      "id": "20631195",
+      "title": "Lights Out: A Cyberattack, A Nation Unprepared, Surviving the Aftermath",
+      "authors": [
+        "Ted Koppel",
+        "Ted Koppel"
+      ],
+      "status_id": 1,
+      "rating": null,
+      "review": "",
+      "reviewed_at": null,
+      "date_added": "2021-03-14",
+      "updated_at": "2026-12-26T16:50:33.71457+00:00",
+      "reads": []
+    },
     {
       "id": "20631189",
       "title": "The Time of Contempt",
@@ -3610,20 +3625,6 @@
           "progress_pages": null
         }
       ]
-    },
-    {
-      "id": "20631195",
-      "title": "Lights Out: A Cyberattack, A Nation Unprepared, Surviving the Aftermath",
-      "authors": [
-        "Ted Koppel"
-      ],
-      "status_id": 1,
-      "rating": null,
-      "review": "",
-      "reviewed_at": null,
-      "date_added": "2021-03-14",
-      "updated_at": "2026-11-11T13:52:55.444165+00:00",
-      "reads": []
     },
     {
       "id": "20631193",
