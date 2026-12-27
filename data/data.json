@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:56:52+00:00",
+  "generated_at": "2026-12-27T11:53:29+00:00",
   "sources": {
     "letterboxd": "ok",
     "hardcover": "ok",
@@ -3752,9 +3752,10 @@
     },
     {
       "id": "20631181",
-      "title": "Everyday Drinking",
+      "title": "Everyday Drinking: The Distilled Kingsley Amis",
       "authors": [
-        "Kingsley Amis"
+        "Kingsley Amis",
+        "Christopher Hitchens"
       ],
       "status_id": 1,
       "rating": null,
@@ -6518,9 +6519,11 @@
     },
     {
       "id": "20630970",
-      "title": "The Man Who Was Thursday",
+      "title": "The Man Who Was Thursday: A Nightmare",
       "authors": [
-        "G. K. Chesterton"
+        "G. K. Chesterton",
+        "Jonathan Lethem",
+        "José Laurênio de Mello"
       ],
       "status_id": 3,
       "rating": 4.0,
