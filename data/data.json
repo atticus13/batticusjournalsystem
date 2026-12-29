@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:31:36+00:00",
+  "generated_at": "2026-12-29T01:08:08+00:00",
   "sources": {
     "letterboxd": "ok",
     "hardcover": "ok",
@@ -6869,6 +6869,28 @@
     }
   ],
   "workouts": [
+    {
+      "id": "21502399569",
+      "type": "Run",
+      "start_local": "2026-12-28T16:51:45Z",
+      "distance_m": 3016.2,
+      "moving_time_s": 1175,
+      "elapsed_time_s": 1182,
+      "elevation_gain_m": 12.0,
+      "avg_hr": 154.6,
+      "max_hr": 164.0
+    },
+    {
+      "id": "21499782951",
+      "type": "WeightTraining",
+      "start_local": "2026-12-28T11:45:07Z",
+      "distance_m": 0.0,
+      "moving_time_s": 2919,
+      "elapsed_time_s": 2924,
+      "elevation_gain_m": 0,
+      "avg_hr": 111.5,
+      "max_hr": 144.0
+    },
     {
       "id": "21449918575",
       "type": "RockClimbing",
