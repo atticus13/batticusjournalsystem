@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:41:22+00:00",
+  "generated_at": "2026-12-29T22:44:06+00:00",
   "sources": {
     "letterboxd": "ok",
     "hardcover": "ok",
@@ -7,6 +7,17 @@
     "letterboxd_tags": "error: HTTP 403 from letterboxd.com/atlas_atticus/tags/diary/: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
   },
   "movies": [
+    {
+      "id": "letterboxd-review-1664181891",
+      "title": "Porco Rosso",
+      "year": 1992,
+      "watched_date": "2026-12-28",
+      "rating": 5.0,
+      "rewatch": true,
+      "review": "Cece and I are cultivating our spirit of adventure in advance of our Mexico trip.",
+      "url": "https://letterboxd.com/atlas_atticus/film/porco-rosso/2/",
+      "tags": []
+    },
     {
       "id": "letterboxd-review-1644049663",
       "title": "Dune: Part Three",
