@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:44:06+00:00",
+  "generated_at": "2026-12-30T12:56:50+00:00",
   "sources": {
     "letterboxd": "ok",
     "hardcover": "ok",
@@ -811,6 +811,27 @@
     }
   ],
   "books": [
+    {
+      "id": "23142749",
+      "title": "Giovanni's Room",
+      "authors": [
+        "James Baldwin",
+        "Caryl Phillips"
+      ],
+      "status_id": 2,
+      "rating": null,
+      "review": "",
+      "reviewed_at": null,
+      "date_added": "2026-12-30",
+      "updated_at": "2026-12-30T02:53:37.622038+00:00",
+      "reads": [
+        {
+          "started_at": "2026-12-29",
+          "finished_at": null,
+          "progress_pages": 22
+        }
+      ]
+    },
     {
       "id": "20631195",
       "title": "Lights Out: A Cyberattack, A Nation Unprepared, Surviving the Aftermath",
@@ -6880,6 +6901,17 @@
     }
   ],
   "workouts": [
+    {
+      "id": "21515667319",
+      "type": "Run",
+      "start_local": "2026-12-29T17:09:23Z",
+      "distance_m": 7162.3,
+      "moving_time_s": 2817,
+      "elapsed_time_s": 2831,
+      "elevation_gain_m": 19.0,
+      "avg_hr": 151.7,
+      "max_hr": 165.0
+    },
     {
       "id": "21502399569",
       "type": "Run",
