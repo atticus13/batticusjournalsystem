@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:41:37+00:00",
+  "generated_at": "2027-01-01T13:46:25+00:00",
   "sources": {
     "letterboxd": "ok",
     "hardcover": "ok",
@@ -7,6 +7,17 @@
     "letterboxd_tags": "error: HTTP 403 from letterboxd.com/atlas_atticus/tags/diary/: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
   },
   "movies": [
+    {
+      "id": "letterboxd-watch-1670686758",
+      "title": "Holiday",
+      "year": 1938,
+      "watched_date": "2026-12-31",
+      "rating": 4.0,
+      "rewatch": true,
+      "review": "",
+      "url": "https://letterboxd.com/atlas_atticus/film/holiday/1/",
+      "tags": []
+    },
     {
       "id": "letterboxd-review-1664181891",
       "title": "Porco Rosso",
@@ -4502,10 +4513,9 @@
     },
     {
       "id": "20631127",
-      "title": "Chronicle of a Death Foretold",
+      "title": "Crónica de una muerte anunciada",
       "authors": [
-        "Gabriel García Márquez",
-        "Gregory Rabassa"
+        "Gabriel García Márquez"
       ],
       "status_id": 3,
       "rating": 5.0,
